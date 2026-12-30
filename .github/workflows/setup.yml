@@ -1,0 +1,13 @@
+name: Repo setup
+on:
+  workflow_dispatch:
+  push:
+    paths: [".setup/**"]
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .setup/apply.py
+        env:
+          TOKEN: ${{ secrets.PORTFOLIO_TOKEN }}

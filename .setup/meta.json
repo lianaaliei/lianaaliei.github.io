@@ -1,0 +1,630 @@
+{
+ "meta": {
+  "ORBIT-UNIVERSE-LAB": {
+   "description": "\ud83e\ude90 Astronomy lab in the browser: fly the Solar System, launch satellites, explore NASA exoplanets, weigh black holes.",
+   "homepage": "https://lianaaliei.github.io/ORBIT-UNIVERSE-LAB/",
+   "topics": [
+    "astronomy",
+    "threejs",
+    "nasa",
+    "exoplanets",
+    "javascript",
+    "education"
+   ]
+  },
+  "ATLAS": {
+   "description": "\ud83c\udf0d A living Earth on a 3D globe: NASA satellite layers, earthquakes, natural events and climate trends.",
+   "homepage": "https://lianaaliei.github.io/ATLAS/",
+   "topics": [
+    "earth",
+    "globe",
+    "nasa",
+    "climate",
+    "webgl",
+    "pwa"
+   ]
+  },
+  "OPEN-LAB": {
+   "description": "\ud83e\uddea Free virtual science lab: 25 interactive physics, chemistry and astronomy experiments.",
+   "homepage": "https://lianaaliei.github.io/OPEN-LAB/",
+   "topics": [
+    "physics",
+    "chemistry",
+    "simulation",
+    "education",
+    "javascript"
+   ]
+  },
+  "NEUROVERSE": {
+   "description": "\ud83e\udde0 Brain lab: explore a 3D brain, fire neurons and watch spiking circuits learn, live in the browser.",
+   "homepage": "https://lianaaliei.github.io/NEUROVERSE/",
+   "topics": [
+    "neuroscience",
+    "threejs",
+    "simulation",
+    "education"
+   ]
+  },
+  "CHRONOS": {
+   "description": "\u23f3 The scientific time machine: the history of the universe on live clocks and zoomable timelines.",
+   "homepage": "https://lianaaliei.github.io/CHRONOS/",
+   "topics": [
+    "timeline",
+    "history",
+    "science",
+    "visualization",
+    "pwa"
+   ]
+  },
+  "QUANTUM-PLAYGROUND": {
+   "description": "\u269b\ufe0f Interactive quantum physics lab: wave packets, interference, measurement and the Bloch sphere.",
+   "homepage": "https://lianaaliei.github.io/QUANTUM-PLAYGROUND/",
+   "topics": [
+    "quantum",
+    "physics",
+    "simulation",
+    "education"
+   ]
+  },
+  "ABYSS": {
+   "description": "\ud83c\udf0a Ocean atlas: live sea conditions and real species records from the shallows to 11 km trenches.",
+   "homepage": "https://lianaaliei.github.io/ABYSS/",
+   "topics": [
+    "ocean",
+    "marine-biology",
+    "open-data",
+    "visualization"
+   ]
+  },
+  "ECOLOGIC": {
+   "description": "\ud83c\udf3f Live biodiversity dashboard: wildlife sightings, threatened species and hotspots from iNaturalist and GBIF.",
+   "homepage": "https://lianaaliei.github.io/ECOLOGIC/",
+   "topics": [
+    "biodiversity",
+    "gbif",
+    "inaturalist",
+    "dashboard",
+    "open-data"
+   ]
+  },
+  "AETHER": {
+   "description": "\ud83e\ude90 Planet lab: design a world and test its physics, from temperature and gravity to habitability.",
+   "homepage": "https://lianaaliei.github.io/AETHER/",
+   "topics": [
+    "astronomy",
+    "planets",
+    "physics",
+    "simulation"
+   ]
+  },
+  "PALIMPSEST": {
+   "description": "\ud83d\udcdc Historical text reconstruction lab: spectral imaging, OCR in 13 scripts and per-word confidence.",
+   "homepage": "https://lianaaliei.github.io/PALIMPSEST/",
+   "topics": [
+    "ocr",
+    "image-processing",
+    "digital-humanities",
+    "tesseract"
+   ]
+  },
+  "SYNAPSE": {
+   "description": "\ud83d\udd78 A researcher's second brain: search scholarly works and grow linked notes into a knowledge graph.",
+   "homepage": "https://lianaaliei.github.io/SYNAPSE/",
+   "topics": [
+    "research",
+    "knowledge-graph",
+    "notes",
+    "pwa"
+   ]
+  },
+  "VERITAS": {
+   "description": "\ud83d\udd0d Scientific evidence lab: see how published research on a claim really splits.",
+   "homepage": "https://lianaaliei.github.io/VERITAS/",
+   "topics": [
+    "research",
+    "science",
+    "evidence",
+    "open-data"
+   ]
+  },
+  "MATTER-LAB": {
+   "description": "\ud83d\udc8e Materials and crystal explorer: 3D lattices, PubChem molecules and a live periodic table.",
+   "homepage": "https://lianaaliei.github.io/MATTER-LAB/",
+   "topics": [
+    "chemistry",
+    "materials",
+    "crystallography",
+    "threejs"
+   ]
+  },
+  "GENOME-MAP": {
+   "description": "\ud83e\uddec Interactive genetics atlas: a 3D double helix with real human gene data from Ensembl.",
+   "homepage": "https://lianaaliei.github.io/GENOME-MAP/",
+   "topics": [
+    "genetics",
+    "bioinformatics",
+    "ensembl",
+    "education"
+   ]
+  },
+  "BRIDGE": {
+   "description": "\ud83c\udf09 World opportunity map: free scholarships, olympiads, courses and research programs for students.",
+   "homepage": "https://lianaaliei.github.io/BRIDGE/",
+   "topics": [
+    "education",
+    "scholarships",
+    "students",
+    "map"
+   ]
+  },
+  "OPEN-KNOWLEDGE": {
+   "description": "\ud83d\udcda Free digital library of books, open-access research, university courses and learning paths.",
+   "homepage": "https://lianaaliei.github.io/OPEN-KNOWLEDGE/",
+   "topics": [
+    "education",
+    "library",
+    "open-access"
+   ]
+  },
+  "Interactive-Periodic-Table": {
+   "description": "\u2697\ufe0f Interactive periodic table: explore every element, its category and properties.",
+   "homepage": "https://lianaaliei.github.io/Interactive-Periodic-Table/",
+   "topics": [
+    "chemistry",
+    "periodic-table",
+    "education"
+   ]
+  },
+  "CodeQuest": {
+   "description": "\ud83c\udfae Learn programming concepts by playing puzzle levels.",
+   "homepage": "https://lianaaliei.github.io/CodeQuest/",
+   "topics": [
+    "education",
+    "game",
+    "programming"
+   ]
+  },
+  "Study-Cat": {
+   "description": "\ud83d\udc31 A cozy focus timer with a cat that keeps you company while you study.",
+   "homepage": "https://lianaaliei.github.io/Study-Cat/",
+   "topics": [
+    "pomodoro",
+    "productivity"
+   ]
+  },
+  "My-Sky-every-task-is-a-star": {
+   "description": "\u2728 A to-do list where every task becomes a star in your sky.",
+   "homepage": "https://lianaaliei.github.io/My-Sky-every-task-is-a-star/",
+   "topics": [
+    "todo",
+    "canvas",
+    "productivity"
+   ]
+  },
+  "Quartz": {
+   "description": "A Redis-compatible in-memory data store in C11 with an epoll event loop. Zero dependencies.",
+   "homepage": null,
+   "topics": [
+    "c",
+    "redis",
+    "database",
+    "epoll",
+    "from-scratch"
+   ]
+  },
+  "Squeeze": {
+   "description": "A gzip-compatible compressor in C++17: DEFLATE, LZ77 and Huffman coding, written without zlib.",
+   "homepage": null,
+   "topics": [
+    "cpp",
+    "compression",
+    "gzip",
+    "deflate",
+    "from-scratch"
+   ]
+  },
+  "Twig": {
+   "description": "Git reimplemented in zero-dependency Node.js. Reads and writes real Git objects, index and refs.",
+   "homepage": null,
+   "topics": [
+    "git",
+    "nodejs",
+    "version-control",
+    "from-scratch"
+   ]
+  },
+  "Ember": {
+   "description": "A small dynamically typed language in Go: lexer, Pratt parser, bytecode compiler and stack VM.",
+   "homepage": null,
+   "topics": [
+    "go",
+    "programming-language",
+    "compiler",
+    "interpreter",
+    "vm"
+   ]
+  },
+  "Tessera": {
+   "description": "A SQL database engine in pure Python: parser, cost-aware planner, indexes, hash joins and transactions.",
+   "homepage": null,
+   "topics": [
+    "python",
+    "sql",
+    "database",
+    "query-planner",
+    "from-scratch"
+   ]
+  },
+  "kvdb": {
+   "description": "An LSM-tree key-value store in Rust with bloom filters and a Redis-protocol server.",
+   "homepage": null,
+   "topics": [
+    "rust",
+    "lsm-tree",
+    "database",
+    "redis"
+   ]
+  },
+  "rx": {
+   "description": "A regex engine in Rust: parser, bytecode compiler and Pike VM with linear-time matching.",
+   "homepage": null,
+   "topics": [
+    "rust",
+    "regex",
+    "vm",
+    "from-scratch"
+   ]
+  },
+  "rev": {
+   "description": "A reversible programming language and interpreter in Rust: every program can run backwards.",
+   "homepage": null,
+   "topics": [
+    "rust",
+    "programming-language",
+    "reversible-computing"
+   ]
+  },
+  "GB.rs": {
+   "description": "A Game Boy emulator in Rust, compiled to WebAssembly and played in the browser.",
+   "homepage": null,
+   "topics": [
+    "rust",
+    "emulator",
+    "gameboy",
+    "webassembly"
+   ]
+  },
+  "kernel": {
+   "description": "A bare-metal x86_64 kernel in Rust that boots and writes straight to VGA memory.",
+   "homepage": null,
+   "topics": [
+    "rust",
+    "os",
+    "kernel",
+    "bare-metal"
+   ]
+  },
+  "Prism": {
+   "description": "A zero-dependency multithreaded path tracer in Rust with metal, glass and emissive materials.",
+   "homepage": null,
+   "topics": [
+    "rust",
+    "path-tracing",
+    "ray-tracing",
+    "graphics"
+   ]
+  },
+  "fluid-fire-rs": {
+   "description": "Real-time 3D fire and smoke in Rust + wgpu: Stable Fluids in WGSL compute shaders with volume ray marching.",
+   "homepage": null,
+   "topics": [
+    "rust",
+    "wgpu",
+    "webgpu",
+    "fluid-simulation",
+    "shaders"
+   ]
+  },
+  "MiniDB": {
+   "description": "A database in Python with a B+ tree, a SQL parser and binary persistence to disk.",
+   "homepage": null,
+   "topics": [
+    "python",
+    "database",
+    "bplus-tree",
+    "sql"
+   ]
+  },
+  "NightWatch": {
+   "description": "A from-scratch pcap analyzer and mini intrusion detector in pure Python.",
+   "homepage": null,
+   "topics": [
+    "python",
+    "networking",
+    "security",
+    "ids",
+    "pcap"
+   ]
+  },
+  "PitFall": {
+   "description": "A low-interaction honeypot that poses as a vulnerable IoT router and writes a threat report.",
+   "homepage": null,
+   "topics": [
+    "python",
+    "security",
+    "honeypot",
+    "networking"
+   ]
+  },
+  "PyTracer": {
+   "description": "A physically based Monte Carlo path tracer built from scratch in Python.",
+   "homepage": null,
+   "topics": [
+    "python",
+    "path-tracing",
+    "graphics",
+    "numpy"
+   ]
+  },
+  "lumen": {
+   "description": "A vectorised Monte Carlo path tracer with glass, depth of field and area lights. numpy + PIL only.",
+   "homepage": null,
+   "topics": [
+    "python",
+    "path-tracing",
+    "graphics"
+   ]
+  },
+  "Erosion": {
+   "description": "An island is generated, then ten million raindrops carve it. Hydraulic erosion in a single C99 file.",
+   "homepage": null,
+   "topics": [
+    "c",
+    "procedural-generation",
+    "terrain",
+    "simulation"
+   ]
+  },
+  "physarum": {
+   "description": "Slime mold simulation in C: 300k agents weaving vein-like networks.",
+   "homepage": null,
+   "topics": [
+    "c",
+    "simulation",
+    "generative-art",
+    "agents"
+   ]
+  },
+  "Rasterette": {
+   "description": "A software 3D rasteriser written from scratch in plain C99, triangle to PNG.",
+   "homepage": null,
+   "topics": [
+    "c",
+    "rasterizer",
+    "graphics",
+    "from-scratch"
+   ]
+  },
+  "ParticleLife": {
+   "description": "Artificial life from one equation: living-looking organisms emerge from attraction rules.",
+   "homepage": null,
+   "topics": [
+    "python",
+    "artificial-life",
+    "simulation"
+   ]
+  },
+  "Lenia": {
+   "description": "Continuous artificial life in Python: creatures self-organise out of random noise.",
+   "homepage": null,
+   "topics": [
+    "python",
+    "artificial-life",
+    "cellular-automata"
+   ]
+  },
+  "Milkyway": {
+   "description": "The Milky Way seen from inside, rendered from scratch: spiral arms, dust and HII regions.",
+   "homepage": null,
+   "topics": [
+    "python",
+    "astronomy",
+    "rendering"
+   ]
+  },
+  "StableFluids": {
+   "description": "A real Navier-Stokes fluid solver (Stam's Stable Fluids) from scratch in Python.",
+   "homepage": null,
+   "topics": [
+    "python",
+    "cfd",
+    "fluid-simulation"
+   ]
+  },
+  "Gray-Scott": {
+   "description": "Gray-Scott reaction-diffusion growing Turing patterns like coral and leopard spots.",
+   "homepage": null,
+   "topics": [
+    "python",
+    "reaction-diffusion",
+    "generative-art"
+   ]
+  },
+  "CosmicFlow": {
+   "description": "Generative art and galaxy physics engine in pure Python.",
+   "homepage": null,
+   "topics": [
+    "python",
+    "generative-art",
+    "n-body"
+   ]
+  },
+  "NeuralForge": {
+   "description": "A deep learning framework from scratch: dense layers, hand-derived backprop and Adam. No ML libraries.",
+   "homepage": null,
+   "topics": [
+    "python",
+    "neural-network",
+    "deep-learning",
+    "from-scratch"
+   ]
+  },
+  "MinGPT": {
+   "description": "A GPT-style decoder-only Transformer with gradient-checked layers, trained from zero in numpy.",
+   "homepage": null,
+   "topics": [
+    "python",
+    "transformer",
+    "language-model",
+    "numpy"
+   ]
+  },
+  "DDPM-From-Scratch": {
+   "description": "A denoising diffusion probabilistic model built with nothing but numpy.",
+   "homepage": null,
+   "topics": [
+    "python",
+    "diffusion-models",
+    "generative",
+    "numpy"
+   ]
+  },
+  "dqnsnake": {
+   "description": "Deep Q-Network that learns Snake from scratch: hand-written network, replay buffer and target net.",
+   "homepage": null,
+   "topics": [
+    "python",
+    "reinforcement-learning",
+    "dqn"
+   ]
+  },
+  "NeuroFlap": {
+   "description": "Neuroevolution: tiny neural networks evolve to master Flappy Bird, no libraries.",
+   "homepage": null,
+   "topics": [
+    "python",
+    "neuroevolution",
+    "genetic-algorithm"
+   ]
+  },
+  "SynthComposer": {
+   "description": "A synthesizer and algorithmic composer from raw waveform math in numpy.",
+   "homepage": null,
+   "topics": [
+    "python",
+    "audio",
+    "synthesizer",
+    "music"
+   ]
+  },
+  "PyRender3D": {
+   "description": "A 3D rendering engine in pure Python with no graphics library.",
+   "homepage": null,
+   "topics": [
+    "python",
+    "3d",
+    "rendering",
+    "rasterizer"
+   ]
+  },
+  "CheckmateEngine": {
+   "description": "\u265f\ufe0f A chess engine you can play against in the browser.",
+   "homepage": "https://lianaaliei.github.io/CheckmateEngine/checkmate_engine.html",
+   "topics": [
+    "chess",
+    "game",
+    "javascript"
+   ]
+  },
+  "DEEPCRAWL": {
+   "description": "A browser roguelike with procedural floors and fog of war.",
+   "homepage": "https://lianaaliei.github.io/DEEPCRAWL/deepcrawl.html",
+   "topics": [
+    "roguelike",
+    "game",
+    "javascript"
+   ]
+  },
+  "Void-Runner": {
+   "description": "Arcade space shooter: blast asteroids and drones.",
+   "homepage": "https://lianaaliei.github.io/Void-Runner/voidrunner.html",
+   "topics": [
+    "game",
+    "canvas",
+    "javascript"
+   ]
+  },
+  "BlackHole": {
+   "description": "A black hole with gravitational lensing, rendered live in the browser.",
+   "homepage": "https://lianaaliei.github.io/BlackHole/black-hole.html",
+   "topics": [
+    "webgl",
+    "black-hole",
+    "physics"
+   ]
+  },
+  "Neon-Hand": {
+   "description": "Draw with light using your hands and a webcam.",
+   "homepage": "https://lianaaliei.github.io/Neon-Hand/NeonHand.html",
+   "topics": [
+    "webcam",
+    "hand-tracking",
+    "creative-coding"
+   ]
+  },
+  "Physica": {
+   "description": "A browser physics sandbox with cloth and ragdolls.",
+   "homepage": "https://lianaaliei.github.io/Physica/physica.html",
+   "topics": [
+    "physics",
+    "simulation",
+    "canvas"
+   ]
+  },
+  "Crater": {
+   "description": "Turn-based two-player artillery game in the browser.",
+   "homepage": "https://lianaaliei.github.io/Crater/crater.html",
+   "topics": [
+    "game",
+    "javascript"
+   ]
+  },
+  "Swarm": {
+   "description": "Survive the horde: collect gems and level up in this browser arcade game.",
+   "homepage": "https://lianaaliei.github.io/Swarm/Swarm.html",
+   "topics": [
+    "game",
+    "javascript"
+   ]
+  },
+  "Slash": {
+   "description": "Swipe to slice the orbs and dodge the bombs.",
+   "homepage": "https://lianaaliei.github.io/Slash/Slash.html",
+   "topics": [
+    "game",
+    "javascript"
+   ]
+  },
+  "Orbit": {
+   "description": "A one-tap orbital slingshot game.",
+   "homepage": "https://lianaaliei.github.io/Orbit/orbit.html",
+   "topics": [
+    "game",
+    "javascript"
+   ]
+  }
+ },
+ "pages": [
+  "lianaaliei.github.io",
+  "CheckmateEngine",
+  "DEEPCRAWL",
+  "Void-Runner",
+  "BlackHole",
+  "Neon-Hand",
+  "Physica",
+  "Crater",
+  "Swarm",
+  "Slash",
+  "Orbit"
+ ]
+}
