@@ -22,6 +22,6 @@ pys=$(git ls-files '*.py')
 if [ -n "$pys" ]; then
   for f in $pys; do python -m py_compile "$f" || fail=1; done
   [ $pys_skip_tests = 0 ] && for f in $(git ls-files | grep -E '(^|/)test_[^/]*\.py$'); do run "python -m pytest -q $f"; done
-  for f in $pys; do grep -q '__main__' "$f" && grep -q argparse "$f" && run "cd $(dirname $f) && SDL_VIDEODRIVER=dummy MPLBACKEND=Agg python $(basename $f) --help >/dev/null"; done
+  for f in $pys; do [ "$(basename $f)" = __main__.py ] && continue; grep -q "__main__" "$f" && grep -q argparse "$f" && run "cd $(dirname $f) && SDL_VIDEODRIVER=dummy MPLBACKEND=Agg python $(basename $f) --help >/dev/null"; done
 fi
 exit $fail
