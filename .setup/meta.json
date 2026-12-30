@@ -612,19 +612,152 @@
     "game",
     "javascript"
    ]
+  },
+  "AI-Data-Detective": {
+   "description": "Autonomous data analyst in Python: point it at any CSV and get a polished HTML report with stats, correlations and insights.",
+   "homepage": null,
+   "topics": [
+    "python",
+    "data-analysis",
+    "pandas",
+    "report"
+   ]
+  },
+  "Art-Shop": {
+   "description": "A multi-page online art shop website in HTML and CSS.",
+   "homepage": null,
+   "topics": [
+    "html",
+    "css",
+    "website"
+   ]
+  },
+  "Calculator": {
+   "description": "A simple command-line calculator in Python.",
+   "homepage": null,
+   "topics": [
+    "python",
+    "beginner"
+   ]
+  },
+  "DeleteMe": {
+   "description": "Real-time invisibility effect with OpenCV: capture the background, then erase yourself from the webcam feed.",
+   "homepage": null,
+   "topics": [
+    "python",
+    "opencv",
+    "computer-vision",
+    "tkinter"
+   ]
+  },
+  "DevHub": {
+   "description": "Django back end for a developer collaboration platform: accounts, repos, boards, chat and docs.",
+   "homepage": null,
+   "topics": [
+    "django",
+    "python",
+    "rest-api",
+    "backend"
+   ]
+  },
+  "Dungeon-Crawler": {
+   "description": "A dungeon crawler game built with Pygame.",
+   "homepage": null,
+   "topics": [
+    "python",
+    "pygame",
+    "game"
+   ]
+  },
+  "Jarvis": {
+   "description": "A Tony Stark style terminal assistant in pure Python with system stats and commands.",
+   "homepage": null,
+   "topics": [
+    "python",
+    "cli",
+    "terminal"
+   ]
+  },
+  "keyforge": {
+   "description": "KEYFORGE: an online store for mechanical keyboards, switches and keycaps, with a Node.js back end.",
+   "homepage": null,
+   "topics": [
+    "nodejs",
+    "ecommerce",
+    "javascript",
+    "fullstack"
+   ]
+  },
+  "lianaaliei": {
+   "description": "My GitHub profile.",
+   "homepage": null,
+   "topics": [
+    "profile"
+   ]
+  },
+  "Snake-Game": {
+   "description": "Classic Snake in Python.",
+   "homepage": null,
+   "topics": [
+    "python",
+    "game"
+   ]
+  },
+  "Snake-Game2": {
+   "description": "Snake, rebuilt with Pygame.",
+   "homepage": null,
+   "topics": [
+    "python",
+    "pygame",
+    "game"
+   ]
+  },
+  "Sona-Hotel": {
+   "description": "Sona: a responsive hotel website with rooms, booking and contact pages.",
+   "homepage": null,
+   "topics": [
+    "html",
+    "css",
+    "bootstrap",
+    "website"
+   ]
+  },
+  "Space-Battle": {
+   "description": "A space shooter game built with Pygame.",
+   "homepage": null,
+   "topics": [
+    "python",
+    "pygame",
+    "game"
+   ]
+  },
+  "Tandis-Clinic": {
+   "description": "Tandis: a clinic website with appointment booking and a PHP admin panel.",
+   "homepage": null,
+   "topics": [
+    "html",
+    "css",
+    "php",
+    "website"
+   ]
+  },
+  "Tempo": {
+   "description": "Tempo: a workout planner that trains for the body you woke up in.",
+   "homepage": null,
+   "topics": [
+    "html",
+    "fitness",
+    "javascript"
+   ]
+  },
+  "Timer": {
+   "description": "A simple countdown timer in Python.",
+   "homepage": null,
+   "topics": [
+    "python",
+    "beginner"
+   ]
   }
  },
- "pages": [
-  "lianaaliei.github.io",
-  "CheckmateEngine",
-  "DEEPCRAWL",
-  "Void-Runner",
-  "BlackHole",
-  "Neon-Hand",
-  "Physica",
-  "Crater",
-  "Swarm",
-  "Slash",
-  "Orbit"
- ]
+ "pages": []
 }
