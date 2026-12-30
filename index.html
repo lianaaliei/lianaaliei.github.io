@@ -227,103 +227,35 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <script>
 var GH="https://github.com/lianaaliei/",PG="https://lianaaliei.github.io/";
 var LANG={Rust:"#dea584",C:"#8a96a8","C++":"#f34b7d",Go:"#00add8",Python:"#5b8fd6",JavaScript:"#f1e05a",WGSL:"#7cf3ff"};
-var LABS=[
- ["ORBIT-UNIVERSE-LAB","Orbit","Astronomy","Fly through the Solar System, launch satellites, explore real NASA exoplanets and weigh black holes.",1],
- ["ATLAS","Atlas","Earth","A living Earth on a 3D globe: NASA satellite layers, earthquakes, natural events and 25 years of climate data.",1],
- ["OPEN-LAB","Open Lab","Physics","25 virtual experiments in physics, chemistry and astronomy with draggable apparatus, live meters and graphs."],
- ["NEUROVERSE","Neuroverse","Biology","Explore a 3D brain, fire a neuron and watch spiking circuits learn, all simulated live."],
- ["CHRONOS","Chronos","Time","The history of the universe on live ticking clocks and zoomable timelines, from the Big Bang to this second."],
- ["QUANTUM-PLAYGROUND","Quantum Playground","Physics","Fire wave packets at barriers, build interference one particle at a time and spin a qubit on the Bloch sphere."],
- ["ABYSS","Abyss","Ocean","An ocean atlas of live sea conditions and real species records from sunlit shallows to 11 km trenches."],
- ["ECOLOGIC","Ecologic","Earth","A live biodiversity dashboard mapping recent wildlife sightings, threatened species and global hotspots."],
- ["AETHER","Aether","Astronomy","Design a planet and test its physics: temperature, gravity, year length and whether it can hold water."],
- ["PALIMPSEST","Palimpsest","Humanities","Recover faded manuscripts with spectral imaging, OCR in 13 scripts and per-word confidence scoring."],
- ["SYNAPSE","Synapse","Research","A researcher's second brain: search millions of papers and grow linked notes into a 3D knowledge graph."],
- ["VERITAS","Veritas","Research","Type a scientific claim and see how the published evidence on it really splits, pulled live."],
- ["MATTER-LAB","Matter Lab","Chemistry","Build 3D crystal lattices, load real molecules from PubChem and compare engineering materials."],
- ["GENOME-MAP","Genome Map","Biology","A rotating 3D double helix with real human gene data loaded live from Ensembl."],
- ["BRIDGE","Bridge","Education","A world map of free scholarships, olympiads, courses and research programs for students everywhere."],
- ["OPEN-KNOWLEDGE","Open Knowledge","Education","A free digital library of books, open-access research, university courses and learning paths."],
- ["Interactive-Periodic-Table","Periodic Table","Chemistry","Every element, explorable, with categories, trends and detail views."],
- ["CodeQuest","CodeQuest","Education","Learn programming concepts by playing through puzzle levels."]
-];
-var SYS=[
- ["Quartz","C","A Redis-compatible in-memory data store in C11 with an epoll event loop. Real redis-cli talks to it."],
- ["Squeeze","C++","A gzip-compatible compressor: DEFLATE with LZ77 and Huffman coding, written without zlib."],
- ["Twig","JavaScript","Git, reimplemented in zero-dependency Node.js. Reads and writes real Git objects, index and refs."],
- ["Ember","Go","A programming language: lexer, Pratt parser, bytecode compiler and stack VM. Zero dependencies."],
- ["Tessera","Python","A SQL engine with a cost-aware planner, indexes, hash joins and undo-log transactions."],
- ["kvdb","Rust","An LSM-tree key-value store with bloom filters, CRC checks and a Redis-protocol server."],
- ["rx","Rust","A regex engine: parser, bytecode compiler and Pike VM. Linear time, no catastrophic backtracking."],
- ["rev","Rust","A reversible programming language where every program can run backwards."],
- ["GB.rs","Rust","A Game Boy emulator compiled to WebAssembly and played in the browser."],
- ["kernel","Rust","A bare-metal x86_64 kernel that boots and writes straight to VGA memory."],
- ["Prism","Rust","A multithreaded path tracer with metal, glass and emissive materials."],
- ["fluid-fire-rs","WGSL","Real-time 3D fire and smoke: Stable Fluids in GPU compute shaders with a volume ray marcher."],
- ["MiniDB","Python","A database with a B+ tree, a SQL parser and binary persistence to disk."],
- ["NightWatch","Python","A pcap analyzer and mini intrusion detector that decodes packets byte by byte."],
- ["PitFall","Python","A honeypot that poses as a vulnerable IoT router and turns attacks into a threat report."]
-];
-var SIMS=[
- ["PyTracer","pytracer","Python","A Monte Carlo path tracer: global illumination, glass and soft shadows."],
- ["Erosion","erosion","C","An island is generated, then ten million raindrops carve it."],
- ["ParticleLife","particlelife","Python","Living-looking organisms emerging from one attraction rule."],
- ["Milkyway","milkyway","Python","The galaxy seen from inside: spiral arms, dust and HII regions."],
- ["Lenia","lenia","Python","Continuous artificial life that organises itself out of noise."],
- ["NeuralForge","neuralforge","Python","A deep learning framework with hand-derived backprop and Adam."],
- ["Prism","prism","Rust","Multithreaded path tracing in Rust."],
- ["Physarum","physarum","C","300,000 slime-mold agents weaving vein-like networks."],
- ["StableFluids","stablefluids","Python","A Navier-Stokes fluid solver, frame by frame."],
- ["Gray-Scott","grayscott","Python","Reaction-diffusion growing Turing patterns."],
- ["Lumen","lumen","Python","A vectorised path tracer with depth of field and Beer-Lambert glass."],
- ["MinGPT","mingpt","Python","A GPT-style Transformer with gradient-checked layers, trained from zero."],
- ["Rasterette","rasterette","C","A software 3D rasteriser in plain C99, triangle to PNG."],
- ["DQN Snake","dqnsnake","Python","Reinforcement learning with a hand-written Deep Q-Network."],
- ["CosmicFlow","cosmicflow","Python","Generative art and an N-body galaxy simulation."],
- ["NeuroFlap","neuroflap","Python","Neural networks that evolve to master Flappy Bird."],
- ["DDPM","ddpm","Python","A denoising diffusion model built with nothing but numpy."],
- ["SynthComposer","synthcomposer","Python","A synthesizer and algorithmic composer from raw waveforms."],
- ["PyRender3D","pyrender3d","Python","A 3D rendering engine with no graphics library at all."]
-];
-var REPO={DQN_Snake:"dqnsnake",DDPM:"DDPM-From-Scratch",Physarum:"physarum",Lumen:"lumen"};
-var GAMES=[
- ["CheckmateEngine","Checkmate Engine","A chess engine you can play against.","checkmate_engine.html"],
- ["DEEPCRAWL","Deepcrawl","A roguelike with procedural floors and fog of war.","deepcrawl.html"],
- ["Void-Runner","Void Runner","Blast asteroids and drones in deep space.","voidrunner.html"],
- ["BlackHole","Black Hole","Gravitational lensing, rendered live.","black-hole.html"],
- ["Neon-Hand","Neon Hand","Draw with light using your hands and a webcam.","NeonHand.html"],
- ["Physica","Physica","A physics sandbox with cloth and ragdolls.","physica.html"],
- ["Crater","Crater","Turn-based artillery for two players.","crater.html"],
- ["Swarm","Swarm","Survive the horde, collect gems, level up.","Swarm.html"],
- ["Slash","Slash","Swipe to slice the orbs, dodge the bombs.","Slash.html"],
- ["Orbit","Orbit","Tap to slingshot between planets.","orbit.html"]
-];
+var LANG2={TypeScript:"#3178c6",Java:"#b07219","C#":"#178600",Kotlin:"#a97bff",Swift:"#f05138",Ruby:"#701516",PHP:"#4f5d95",Shell:"#89e051",HTML:"#e34c26",CSS:"#563d7c",Zig:"#ec915c",Haskell:"#5e5086",Lua:"#000080",Dart:"#00b4ab"};
+function lc(l){return LANG[l]||LANG2[l]||"#a4a6ad"}
+function esc(t){return String(t==null?"":t).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 function el(h){var d=document.createElement("div");d.innerHTML=h.trim();return d.firstChild}
 // marquee
 var words=["Rust","Compilers","Path tracing","WebGL","Databases","Fluid dynamics","Neural networks","Emulators","Live data","Artificial life","Networking","Science labs"];
 var mq=document.getElementById("mq");mq.innerHTML=words.concat(words).map(function(w){return"<span><i>✦</i>"+w+"</span>"}).join("");
-// labs
-var cats=["All"];LABS.forEach(function(l){if(cats.indexOf(l[2])<0)cats.push(l[2])});
-var lc=document.getElementById("labChips"),lg=document.getElementById("labGrid");
-lc.innerHTML=cats.map(function(c,i){return'<button class="chip'+(i?"":" on")+'" data-c="'+c+'">'+c+"</button>"}).join("");
-LABS.forEach(function(l){lg.appendChild(el('<article class="card rv'+(l[4]?" big":"")+'" data-c="'+l[2]+'"><a class="ph" href="'+PG+l[0]+'/" target="_blank" rel="noopener" aria-label="Open '+l[1]+'"><img src="shots/'+l[0]+'.webp" alt="'+l[1]+' screenshot" loading="lazy" width="1000" height="625"></a><div class="bd"><div class="tg mono">'+l[2]+'</div><h3>'+l[1]+'</h3><p>'+l[3]+'</p><div class="ln"><a class="live" href="'+PG+l[0]+'/" target="_blank" rel="noopener">Live demo ↗</a><a href="'+GH+l[0]+'" target="_blank" rel="noopener">Source</a></div></div></article>'))});
-lc.addEventListener("click",function(e){var b=e.target.closest(".chip");if(!b)return;[].forEach.call(lc.children,function(x){x.classList.toggle("on",x===b)});var c=b.dataset.c;[].forEach.call(lg.children,function(x){x.classList.toggle("hide",c!=="All"&&x.dataset.c!==c)})});
-// systems
-var sl=document.getElementById("sysList");
-SYS.forEach(function(s,i){sl.appendChild(el('<a class="row rv" href="'+GH+s[0]+'" target="_blank" rel="noopener"><span class="ix mono">'+String(i+1).padStart(2,"0")+'</span><h3>'+s[0]+'</h3><p>'+s[2]+'</p><span class="lang"><i style="background:'+LANG[s[1]]+'"></i>'+s[1]+'</span><span class="ar">↗</span></a>'))});
-// gallery
-var gl=document.getElementById("gal");
-SIMS.forEach(function(s){var r=REPO[s[0].replace(/ /g,"_")]||s[0];gl.appendChild(el('<a class="gi rv" href="'+GH+r+'" target="_blank" rel="noopener"><img src="img/'+s[1]+'.webp" alt="'+s[0]+' output" loading="lazy"><div class="cap"><h3>'+s[0]+'</h3><p>'+s[3]+'</p><div class="tg mono"><span class="lang"><i style="background:'+LANG[s[2]]+'"></i>'+s[2]+'</span></div></div></a>'))});
-// games
-var gm=document.getElementById("games");
-GAMES.forEach(function(g){gm.appendChild(el('<a class="gm" href="'+PG+g[0]+'/'+g[3]+'" target="_blank" rel="noopener"><div><h3>'+g[1]+'</h3><p>'+g[2]+'</p></div><span class="mono">Play ↗</span></a>'))});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{rootMargin:"0px 0px -8% 0px"});
+function render(D){
+ var LABS=D.labs||[],SYS=D.systems||[],SIMS=D.sims||[],GAMES=D.games||[];
+ var cats=["All"];LABS.forEach(function(l){if(cats.indexOf(l.tag)<0)cats.push(l.tag)});
+ var lcp=document.getElementById("labChips"),lg=document.getElementById("labGrid");
+ lcp.innerHTML=cats.map(function(c,i){return'<button class="chip'+(i?"":" on")+'" data-c="'+esc(c)+'">'+esc(c)+"</button>"}).join("");
+ LABS.forEach(function(l){var live=l.url||PG+l.repo+"/";lg.appendChild(el('<article class="card rv'+(l.big?" big":"")+'" data-c="'+esc(l.tag)+'"><a class="ph" href="'+esc(live)+'" target="_blank" rel="noopener" aria-label="Open '+esc(l.title)+'"><img src="'+esc(l.img)+'" alt="'+esc(l.title)+' screenshot" loading="lazy" width="1000" height="625"></a><div class="bd"><div class="tg mono">'+esc(l.tag)+'</div><h3>'+esc(l.title)+'</h3><p>'+esc(l.desc)+'</p><div class="ln"><a class="live" href="'+esc(live)+'" target="_blank" rel="noopener">Live demo ↗</a><a href="'+GH+esc(l.repo)+'" target="_blank" rel="noopener">Source</a></div></div></article>'))});
+ lcp.addEventListener("click",function(e){var b=e.target.closest(".chip");if(!b)return;[].forEach.call(lcp.children,function(x){x.classList.toggle("on",x===b)});var c=b.dataset.c;[].forEach.call(lg.children,function(x){x.classList.toggle("hide",c!=="All"&&x.dataset.c!==c)})});
+ var sl=document.getElementById("sysList");
+ SYS.forEach(function(s,i){sl.appendChild(el('<a class="row rv" href="'+GH+esc(s.repo)+'" target="_blank" rel="noopener"><span class="ix mono">'+String(i+1).padStart(2,"0")+'</span><h3>'+esc(s.title)+'</h3><p>'+esc(s.desc)+'</p><span class="lang"><i style="background:'+lc(s.lang)+'"></i>'+esc(s.lang)+'</span><span class="ar">↗</span></a>'))});
+ var gl=document.getElementById("gal");
+ SIMS.forEach(function(s){gl.appendChild(el('<a class="gi rv" href="'+GH+esc(s.repo)+'" target="_blank" rel="noopener"><img src="'+esc(s.img)+'" alt="'+esc(s.title)+' output" loading="lazy"><div class="cap"><h3>'+esc(s.title)+'</h3><p>'+esc(s.desc)+'</p><div class="tg mono"><span class="lang"><i style="background:'+lc(s.lang)+'"></i>'+esc(s.lang)+'</span></div></div></a>'))});
+ var gm=document.getElementById("games");
+ GAMES.forEach(function(g){var u=g.file?PG+g.repo+"/"+g.file:(g.url||GH+g.repo);gm.appendChild(el('<a class="gm" href="'+esc(u)+'" target="_blank" rel="noopener"><div><h3>'+esc(g.title)+'</h3><p>'+esc(g.desc)+'</p></div><span class="mono">'+(g.file||g.url?"Play ↗":"Code ↗")+'</span></a>'))});
+ var st=document.querySelectorAll(".stats b");if(D.stats){st[0].dataset.c=D.stats.repos;st[1].dataset.c=D.stats.live;st[2].dataset.c=D.stats.langs}else{st[1].dataset.c=LABS.length+GAMES.length}
+ document.querySelectorAll(".rv").forEach(function(x){io.observe(x)});
+ document.querySelectorAll(".stats b").forEach(function(b){var t=+b.dataset.c,s=performance.now();if(!t){b.textContent="0";return}(function f(n){var k=Math.min(1,(n-s)/1600);b.textContent=Math.round(t*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(f)})(s)});
+}
+fetch("data/projects.json",{cache:"no-cache"}).then(function(r){return r.json()}).then(render).catch(function(){render({})});
 document.getElementById("yr").textContent=new Date().getFullYear();
 // nav
 var nav=document.getElementById("nav");addEventListener("scroll",function(){nav.classList.toggle("s",scrollY>40)},{passive:true});
-// reveal + counters
-var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{rootMargin:"0px 0px -8% 0px"});
-document.querySelectorAll(".rv").forEach(function(x){io.observe(x)});
-document.querySelectorAll("[data-c]").forEach(function(b){if(b.tagName!=="B")return;var t=+b.dataset.c,s=performance.now();if(!t){b.textContent="0";return}(function f(n){var k=Math.min(1,(n-s)/1600);b.textContent=Math.round(t*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(f)})(s)});
 // hero field: particle-life style flow
 (function(){var c=document.getElementById("field"),x=c.getContext("2d"),W,H,P=[],N,dpr=Math.min(2,devicePixelRatio||1),mx=-1e4,my=-1e4;
 var cols=["#d9ff5b","#7cf3ff","#f2f1ec","#ff8fb1"],M=[[.6,-.3,.2,.4],[.3,.5,-.4,.1],[-.2,.4,.3,-.5],[.5,-.1,.4,.2]];

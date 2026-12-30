@@ -1,0 +1,464 @@
+{
+ "labs": [
+  {
+   "repo": "ORBIT-UNIVERSE-LAB",
+   "title": "Orbit",
+   "tag": "Astronomy",
+   "desc": "Fly through the Solar System, launch satellites, explore real NASA exoplanets and weigh black holes.",
+   "big": true,
+   "img": "shots/ORBIT-UNIVERSE-LAB.webp"
+  },
+  {
+   "repo": "ATLAS",
+   "title": "Atlas",
+   "tag": "Earth",
+   "desc": "A living Earth on a 3D globe: NASA satellite layers, earthquakes, natural events and 25 years of climate data.",
+   "big": true,
+   "img": "shots/ATLAS.webp"
+  },
+  {
+   "repo": "OPEN-LAB",
+   "title": "Open Lab",
+   "tag": "Physics",
+   "desc": "25 virtual experiments in physics, chemistry and astronomy with draggable apparatus, live meters and graphs.",
+   "big": false,
+   "img": "shots/OPEN-LAB.webp"
+  },
+  {
+   "repo": "NEUROVERSE",
+   "title": "Neuroverse",
+   "tag": "Biology",
+   "desc": "Explore a 3D brain, fire a neuron and watch spiking circuits learn, all simulated live.",
+   "big": false,
+   "img": "shots/NEUROVERSE.webp"
+  },
+  {
+   "repo": "CHRONOS",
+   "title": "Chronos",
+   "tag": "Time",
+   "desc": "The history of the universe on live ticking clocks and zoomable timelines, from the Big Bang to this second.",
+   "big": false,
+   "img": "shots/CHRONOS.webp"
+  },
+  {
+   "repo": "QUANTUM-PLAYGROUND",
+   "title": "Quantum Playground",
+   "tag": "Physics",
+   "desc": "Fire wave packets at barriers, build interference one particle at a time and spin a qubit on the Bloch sphere.",
+   "big": false,
+   "img": "shots/QUANTUM-PLAYGROUND.webp"
+  },
+  {
+   "repo": "ABYSS",
+   "title": "Abyss",
+   "tag": "Ocean",
+   "desc": "An ocean atlas of live sea conditions and real species records from sunlit shallows to 11 km trenches.",
+   "big": false,
+   "img": "shots/ABYSS.webp"
+  },
+  {
+   "repo": "ECOLOGIC",
+   "title": "Ecologic",
+   "tag": "Earth",
+   "desc": "A live biodiversity dashboard mapping recent wildlife sightings, threatened species and global hotspots.",
+   "big": false,
+   "img": "shots/ECOLOGIC.webp"
+  },
+  {
+   "repo": "AETHER",
+   "title": "Aether",
+   "tag": "Astronomy",
+   "desc": "Design a planet and test its physics: temperature, gravity, year length and whether it can hold water.",
+   "big": false,
+   "img": "shots/AETHER.webp"
+  },
+  {
+   "repo": "PALIMPSEST",
+   "title": "Palimpsest",
+   "tag": "Humanities",
+   "desc": "Recover faded manuscripts with spectral imaging, OCR in 13 scripts and per-word confidence scoring.",
+   "big": false,
+   "img": "shots/PALIMPSEST.webp"
+  },
+  {
+   "repo": "SYNAPSE",
+   "title": "Synapse",
+   "tag": "Research",
+   "desc": "A researcher's second brain: search millions of papers and grow linked notes into a 3D knowledge graph.",
+   "big": false,
+   "img": "shots/SYNAPSE.webp"
+  },
+  {
+   "repo": "VERITAS",
+   "title": "Veritas",
+   "tag": "Research",
+   "desc": "Type a scientific claim and see how the published evidence on it really splits, pulled live.",
+   "big": false,
+   "img": "shots/VERITAS.webp"
+  },
+  {
+   "repo": "MATTER-LAB",
+   "title": "Matter Lab",
+   "tag": "Chemistry",
+   "desc": "Build 3D crystal lattices, load real molecules from PubChem and compare engineering materials.",
+   "big": false,
+   "img": "shots/MATTER-LAB.webp"
+  },
+  {
+   "repo": "GENOME-MAP",
+   "title": "Genome Map",
+   "tag": "Biology",
+   "desc": "A rotating 3D double helix with real human gene data loaded live from Ensembl.",
+   "big": false,
+   "img": "shots/GENOME-MAP.webp"
+  },
+  {
+   "repo": "BRIDGE",
+   "title": "Bridge",
+   "tag": "Education",
+   "desc": "A world map of free scholarships, olympiads, courses and research programs for students everywhere.",
+   "big": false,
+   "img": "shots/BRIDGE.webp"
+  },
+  {
+   "repo": "OPEN-KNOWLEDGE",
+   "title": "Open Knowledge",
+   "tag": "Education",
+   "desc": "A free digital library of books, open-access research, university courses and learning paths.",
+   "big": false,
+   "img": "shots/OPEN-KNOWLEDGE.webp"
+  },
+  {
+   "repo": "Interactive-Periodic-Table",
+   "title": "Periodic Table",
+   "tag": "Chemistry",
+   "desc": "Every element, explorable, with categories, trends and detail views.",
+   "big": false,
+   "img": "shots/Interactive-Periodic-Table.webp"
+  },
+  {
+   "repo": "CodeQuest",
+   "title": "CodeQuest",
+   "tag": "Education",
+   "desc": "Learn programming concepts by playing through puzzle levels.",
+   "big": false,
+   "img": "shots/CodeQuest.webp"
+  }
+ ],
+ "systems": [
+  {
+   "repo": "Quartz",
+   "title": "Quartz",
+   "lang": "C",
+   "desc": "A Redis-compatible in-memory data store in C11 with an epoll event loop. Real redis-cli talks to it."
+  },
+  {
+   "repo": "Squeeze",
+   "title": "Squeeze",
+   "lang": "C++",
+   "desc": "A gzip-compatible compressor: DEFLATE with LZ77 and Huffman coding, written without zlib."
+  },
+  {
+   "repo": "Twig",
+   "title": "Twig",
+   "lang": "JavaScript",
+   "desc": "Git, reimplemented in zero-dependency Node.js. Reads and writes real Git objects, index and refs."
+  },
+  {
+   "repo": "Ember",
+   "title": "Ember",
+   "lang": "Go",
+   "desc": "A programming language: lexer, Pratt parser, bytecode compiler and stack VM. Zero dependencies."
+  },
+  {
+   "repo": "Tessera",
+   "title": "Tessera",
+   "lang": "Python",
+   "desc": "A SQL engine with a cost-aware planner, indexes, hash joins and undo-log transactions."
+  },
+  {
+   "repo": "kvdb",
+   "title": "kvdb",
+   "lang": "Rust",
+   "desc": "An LSM-tree key-value store with bloom filters, CRC checks and a Redis-protocol server."
+  },
+  {
+   "repo": "rx",
+   "title": "rx",
+   "lang": "Rust",
+   "desc": "A regex engine: parser, bytecode compiler and Pike VM. Linear time, no catastrophic backtracking."
+  },
+  {
+   "repo": "rev",
+   "title": "rev",
+   "lang": "Rust",
+   "desc": "A reversible programming language where every program can run backwards."
+  },
+  {
+   "repo": "GB.rs",
+   "title": "GB.rs",
+   "lang": "Rust",
+   "desc": "A Game Boy emulator compiled to WebAssembly and played in the browser."
+  },
+  {
+   "repo": "kernel",
+   "title": "kernel",
+   "lang": "Rust",
+   "desc": "A bare-metal x86_64 kernel that boots and writes straight to VGA memory."
+  },
+  {
+   "repo": "Prism",
+   "title": "Prism",
+   "lang": "Rust",
+   "desc": "A multithreaded path tracer with metal, glass and emissive materials."
+  },
+  {
+   "repo": "fluid-fire-rs",
+   "title": "fluid-fire-rs",
+   "lang": "WGSL",
+   "desc": "Real-time 3D fire and smoke: Stable Fluids in GPU compute shaders with a volume ray marcher."
+  },
+  {
+   "repo": "MiniDB",
+   "title": "MiniDB",
+   "lang": "Python",
+   "desc": "A database with a B+ tree, a SQL parser and binary persistence to disk."
+  },
+  {
+   "repo": "NightWatch",
+   "title": "NightWatch",
+   "lang": "Python",
+   "desc": "A pcap analyzer and mini intrusion detector that decodes packets byte by byte."
+  },
+  {
+   "repo": "PitFall",
+   "title": "PitFall",
+   "lang": "Python",
+   "desc": "A honeypot that poses as a vulnerable IoT router and turns attacks into a threat report."
+  }
+ ],
+ "sims": [
+  {
+   "repo": "PyTracer",
+   "title": "PyTracer",
+   "lang": "Python",
+   "desc": "A Monte Carlo path tracer: global illumination, glass and soft shadows.",
+   "img": "img/pytracer.webp"
+  },
+  {
+   "repo": "Erosion",
+   "title": "Erosion",
+   "lang": "C",
+   "desc": "An island is generated, then ten million raindrops carve it.",
+   "img": "img/erosion.webp"
+  },
+  {
+   "repo": "ParticleLife",
+   "title": "ParticleLife",
+   "lang": "Python",
+   "desc": "Living-looking organisms emerging from one attraction rule.",
+   "img": "img/particlelife.webp"
+  },
+  {
+   "repo": "Milkyway",
+   "title": "Milkyway",
+   "lang": "Python",
+   "desc": "The galaxy seen from inside: spiral arms, dust and HII regions.",
+   "img": "img/milkyway.webp"
+  },
+  {
+   "repo": "Lenia",
+   "title": "Lenia",
+   "lang": "Python",
+   "desc": "Continuous artificial life that organises itself out of noise.",
+   "img": "img/lenia.webp"
+  },
+  {
+   "repo": "NeuralForge",
+   "title": "NeuralForge",
+   "lang": "Python",
+   "desc": "A deep learning framework with hand-derived backprop and Adam.",
+   "img": "img/neuralforge.webp"
+  },
+  {
+   "repo": "Prism",
+   "title": "Prism",
+   "lang": "Rust",
+   "desc": "Multithreaded path tracing in Rust.",
+   "img": "img/prism.webp"
+  },
+  {
+   "repo": "physarum",
+   "title": "Physarum",
+   "lang": "C",
+   "desc": "300,000 slime-mold agents weaving vein-like networks.",
+   "img": "img/physarum.webp"
+  },
+  {
+   "repo": "StableFluids",
+   "title": "StableFluids",
+   "lang": "Python",
+   "desc": "A Navier-Stokes fluid solver, frame by frame.",
+   "img": "img/stablefluids.webp"
+  },
+  {
+   "repo": "Gray-Scott",
+   "title": "Gray-Scott",
+   "lang": "Python",
+   "desc": "Reaction-diffusion growing Turing patterns.",
+   "img": "img/grayscott.webp"
+  },
+  {
+   "repo": "lumen",
+   "title": "Lumen",
+   "lang": "Python",
+   "desc": "A vectorised path tracer with depth of field and Beer-Lambert glass.",
+   "img": "img/lumen.webp"
+  },
+  {
+   "repo": "MinGPT",
+   "title": "MinGPT",
+   "lang": "Python",
+   "desc": "A GPT-style Transformer with gradient-checked layers, trained from zero.",
+   "img": "img/mingpt.webp"
+  },
+  {
+   "repo": "Rasterette",
+   "title": "Rasterette",
+   "lang": "C",
+   "desc": "A software 3D rasteriser in plain C99, triangle to PNG.",
+   "img": "img/rasterette.webp"
+  },
+  {
+   "repo": "dqnsnake",
+   "title": "DQN Snake",
+   "lang": "Python",
+   "desc": "Reinforcement learning with a hand-written Deep Q-Network.",
+   "img": "img/dqnsnake.webp"
+  },
+  {
+   "repo": "CosmicFlow",
+   "title": "CosmicFlow",
+   "lang": "Python",
+   "desc": "Generative art and an N-body galaxy simulation.",
+   "img": "img/cosmicflow.webp"
+  },
+  {
+   "repo": "NeuroFlap",
+   "title": "NeuroFlap",
+   "lang": "Python",
+   "desc": "Neural networks that evolve to master Flappy Bird.",
+   "img": "img/neuroflap.webp"
+  },
+  {
+   "repo": "DDPM-From-Scratch",
+   "title": "DDPM",
+   "lang": "Python",
+   "desc": "A denoising diffusion model built with nothing but numpy.",
+   "img": "img/ddpm.webp"
+  },
+  {
+   "repo": "SynthComposer",
+   "title": "SynthComposer",
+   "lang": "Python",
+   "desc": "A synthesizer and algorithmic composer from raw waveforms.",
+   "img": "img/synthcomposer.webp"
+  },
+  {
+   "repo": "PyRender3D",
+   "title": "PyRender3D",
+   "lang": "Python",
+   "desc": "A 3D rendering engine with no graphics library at all.",
+   "img": "img/pyrender3d.webp"
+  }
+ ],
+ "games": [
+  {
+   "repo": "CheckmateEngine",
+   "title": "Checkmate Engine",
+   "desc": "A chess engine you can play against.",
+   "file": "checkmate_engine.html"
+  },
+  {
+   "repo": "DEEPCRAWL",
+   "title": "Deepcrawl",
+   "desc": "A roguelike with procedural floors and fog of war.",
+   "file": "deepcrawl.html"
+  },
+  {
+   "repo": "Void-Runner",
+   "title": "Void Runner",
+   "desc": "Blast asteroids and drones in deep space.",
+   "file": "voidrunner.html"
+  },
+  {
+   "repo": "BlackHole",
+   "title": "Black Hole",
+   "desc": "Gravitational lensing, rendered live.",
+   "file": "black-hole.html"
+  },
+  {
+   "repo": "Neon-Hand",
+   "title": "Neon Hand",
+   "desc": "Draw with light using your hands and a webcam.",
+   "file": "NeonHand.html"
+  },
+  {
+   "repo": "Physica",
+   "title": "Physica",
+   "desc": "A physics sandbox with cloth and ragdolls.",
+   "file": "physica.html"
+  },
+  {
+   "repo": "Crater",
+   "title": "Crater",
+   "desc": "Turn-based artillery for two players.",
+   "file": "crater.html"
+  },
+  {
+   "repo": "Swarm",
+   "title": "Swarm",
+   "desc": "Survive the horde, collect gems, level up.",
+   "file": "Swarm.html"
+  },
+  {
+   "repo": "Slash",
+   "title": "Slash",
+   "desc": "Swipe to slice the orbs, dodge the bombs.",
+   "file": "Slash.html"
+  },
+  {
+   "repo": "Orbit",
+   "title": "Orbit",
+   "desc": "Tap to slingshot between planets.",
+   "file": "orbit.html"
+  }
+ ],
+ "exclude": [
+  "lianaaliei",
+  "lianaaliei.github.io",
+  "Calculator",
+  "Timer",
+  "Snake-Game",
+  "Snake-Game2",
+  "Art-Shop",
+  "Sona-Hotel",
+  "Tandis-Clinic",
+  "Gemini",
+  "AI-Data-Detective",
+  "DeleteMe",
+  "DevHub",
+  "Jarvis",
+  "keyforge",
+  "Tempo",
+  "Space-Battle",
+  "Dungeon-Crawler",
+  "Study-Cat",
+  "My-Sky-every-task-is-a-star"
+ ],
+ "stats": {
+  "repos": 81,
+  "live": 28,
+  "langs": 6
+ }
+}
