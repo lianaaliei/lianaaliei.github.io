@@ -1,0 +1,28 @@
+name: Health check
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 4 * * 1"
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        repo: ["Quartz","Squeeze","Twig","Ember","Tessera","kvdb","rx","rev","GB.rs","kernel","Prism","fluid-fire-rs","MiniDB","NightWatch","PitFall","PyTracer","lumen","Erosion","physarum","Rasterette","ParticleLife","Lenia","Milkyway","StableFluids","Gray-Scott","CosmicFlow","NeuralForge","MinGPT","DDPM-From-Scratch","dqnsnake","NeuroFlap","SynthComposer","PyRender3D","AI-Data-Detective","DeleteMe","DevHub","Jarvis","keyforge","Space-Battle","Dungeon-Crawler","Snake-Game2","Calculator","Timer"]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: site
+      - uses: actions/checkout@v4
+        with:
+          repository: lianaaliei/${{ matrix.repo }}
+          path: repo
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-go@v5
+        with:
+          go-version: stable
+      - run: pip install -q numpy pillow scipy matplotlib pandas scikit-learn seaborn pygame opencv-python-headless psutil pytest django djangorestframework channels python-dotenv 2>/dev/null || true
+      - run: bash site/.github/scripts/check_repo.sh
