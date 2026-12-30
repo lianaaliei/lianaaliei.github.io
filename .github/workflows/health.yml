@@ -1,6 +1,10 @@
 name: Health check
 on:
   workflow_dispatch:
+    inputs:
+      repos:
+        description: JSON list of repositories (empty = all)
+        default: ""
   schedule:
     - cron: "0 4 * * 1"
 jobs:
@@ -9,7 +13,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        repo: ["Quartz","Squeeze","Twig","Ember","Tessera","kvdb","rx","rev","GB.rs","kernel","Prism","fluid-fire-rs","MiniDB","NightWatch","PitFall","PyTracer","lumen","Erosion","physarum","Rasterette","ParticleLife","Lenia","Milkyway","StableFluids","Gray-Scott","CosmicFlow","NeuralForge","MinGPT","DDPM-From-Scratch","dqnsnake","NeuroFlap","SynthComposer","PyRender3D","AI-Data-Detective","DeleteMe","DevHub","Jarvis","keyforge","Space-Battle","Dungeon-Crawler","Snake-Game2","Calculator","Timer"]
+        repo: ${{ fromJSON(inputs.repos != '' && inputs.repos || '["Quartz","Squeeze","Twig","Ember","Tessera","kvdb","rx","rev","GB.rs","kernel","Prism","fluid-fire-rs","MiniDB","NightWatch","PitFall","PyTracer","lumen","Erosion","physarum","Rasterette","ParticleLife","Lenia","Milkyway","StableFluids","Gray-Scott","CosmicFlow","NeuralForge","MinGPT","DDPM-From-Scratch","dqnsnake","NeuroFlap","SynthComposer","PyRender3D","AI-Data-Detective","DeleteMe","DevHub","Jarvis","keyforge","Space-Battle","Dungeon-Crawler","Snake-Game2","Calculator","Timer"]') }}
     steps:
       - uses: actions/checkout@v4
         with:
